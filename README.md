@@ -16,28 +16,48 @@ I used Generative AI tools, including ChatGPT, as learning assistants throughout
 
 # PROJECTS COMPLETED IN THIS COURSE
 Project 1 chapter 1 Machine learning review
+
 Project 2 chapter 2 Classification
+
 Project 3 chapter 5 Support vector machines
+
 Project 4 chapter 6 Decision trees
+
 Project 5 chapter 8 Dimensionality reduction
+
 Project 6 chapter 10 Artificial neural network
+
 Project 7 chapter 16 Natural language processing
 
 # SKILLS AND TECHNOLOGIES
 Python programming
+
 Data preprocessing and cleaning
+
 Machine learning Algorithms
+
 Classification and model Evaluation
+
 Support vector machines
+
 Decision tree
+
 Principal Component analysis
+
 Artificial neural network
+
 Natural language processing
+
 Data Visualization
+
 NumPy and pandas
+
 Scikit-learn
+
 TensorFlow and keras
+
 NLTK and Textblob
+
 Google colab
 
 # Link to project notebooks
